@@ -57,6 +57,9 @@ class Threshold(Activation):
 
 
 if __name__ == '__main__':
+    print("AAA")
+    asd
+    
     S = Sigmoid()
     print(S)
     print("Sigmoid(0) =", S(0))
@@ -74,6 +77,9 @@ if __name__ == '__main__':
     def weights(n=10):
         return [float(_) / n for _ in [(x - n) for x in list(range(0, 2 * n))]] + [1.0]
 
+    print(weights())
+    asd
+    
     def brute_force_training(N, training):
         num_weights = len(N.ws) 
         for w0 in weights():
